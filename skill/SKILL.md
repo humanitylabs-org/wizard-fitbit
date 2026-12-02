@@ -3,7 +3,7 @@ name: wizard-fitbit
 description: Use when the owner asks about his Fitbit or Pixel Watch connection, setup or sync. Health questions go to Health.
 version: 0.1.2
 author: Humanity Labs
-license: GPL-3.0-only
+license: MIT
 metadata:
   hermes:
     tags: [fitbit, google-health, health-data, connector]
