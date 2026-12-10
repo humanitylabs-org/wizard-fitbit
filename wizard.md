@@ -4,7 +4,7 @@ id: wizard-fitbit
 name: Fitbit
 type: external
 category: system
-version: 0.1.2
+version: 0.1.3
 summary: Connect a Fitbit or Pixel Watch (needs your own free Google developer project). Health gets sleep, HRV, resting heart rate, activity.
 tags: [data]
 license: MIT
