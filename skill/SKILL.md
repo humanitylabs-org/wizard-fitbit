@@ -1,7 +1,7 @@
 ---
 name: wizard-fitbit
 description: Use when the owner asks about his Fitbit or Pixel Watch connection, setup or sync. Health questions go to Health.
-version: 0.1.3
+version: 0.1.4
 author: Humanity Labs
 license: MIT
 metadata:
